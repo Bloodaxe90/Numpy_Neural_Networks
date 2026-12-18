@@ -1,5 +1,7 @@
 <h1 align="center">Numpy Neural Networks</h1>
 
+> **Hand-coded:** I built this project without any AI-generated code.
+
 <h2>Description:</h2>
 
 <p>
